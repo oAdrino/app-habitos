@@ -1,0 +1,31 @@
+[
+    {
+        "nome": "nome",
+        "tipo": "remedio",
+        "horario": "07:30",
+        "frequencia": [
+            "diario"
+        ]
+    },
+    {
+        "nome": "Beber água",
+        "tipo": "rotina",
+        "horario": "09:00",
+        "frequencia": [
+            "segunda",
+            "terça",
+            "quarta"
+        ],
+        "observacoes": "Beber 500ml"
+    },
+    {
+        "nome": "dadadadad",
+        "tipo": "outro",
+        "horario": "13:40",
+        "frequencia": [
+            "quinta",
+            "domingo"
+        ],
+        "observacoes": "adasas"
+    }
+]
